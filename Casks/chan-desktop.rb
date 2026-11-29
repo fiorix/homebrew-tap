@@ -3,8 +3,8 @@
 # to the fiorix/homebrew-tap tap at this relative path. The DMG asset name
 # must match web/packages/marketing/scripts/release-assets.mjs (desktopAssets).
 cask "chan-desktop" do
-  version "0.135.0"
-  sha256 "1e20351f8b7f1fb05f612e7d9565ee2ead344613db548cbca001a05bfdc969ad"
+  version "0.136.0"
+  sha256 "4ad06107e667148ef5ab2837edefb7886d3fe3233412f3d4828a03669c00bcee"
 
   url "https://github.com/fiorix/chan/releases/download/v#{version}/Chan_#{version}.dmg"
   name "Chan"

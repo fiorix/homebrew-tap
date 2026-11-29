@@ -7,10 +7,10 @@
 class Chan < Formula
   desc "Supercharged terminal emulator, headless server and CLI"
   homepage "https://chan.app/"
-  # No version stanza: brew scans it from the /v0.135.0/ URL path and
+  # No version stanza: brew scans it from the /v0.136.0/ URL path and
   # audit rejects an explicit duplicate.
-  url "https://github.com/fiorix/chan/releases/download/v0.135.0/chan-aarch64-apple-darwin.tar.gz"
-  sha256 "72d0c17558ec5c80c24ff5446abac31f03dda3eeca8b5663763ee8b2d4ddd7c9"
+  url "https://github.com/fiorix/chan/releases/download/v0.136.0/chan-aarch64-apple-darwin.tar.gz"
+  sha256 "2de9b9b0b784797d3f7ba87c053fb007b1e7d79b987b8019a939ffa89b98694c"
   license "Apache-2.0"
 
   livecheck do
