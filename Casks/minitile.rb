@@ -1,6 +1,6 @@
 cask "minitile" do
-  version "0.11.1"
-  sha256 "35dd6ae75e7bc1df6332882c5e929e1aef7fa131d4dc998b3d0a81df4bf5b9c6"
+  version "0.12.0"
+  sha256 "02233b0bbb79b7d5b494caa3922015db5cd34bea0da00dd6e5e105b7a1191322"
 
   url "https://github.com/fiorix/minitile/releases/download/v#{version}/minitile.dmg"
   name "minitile"
